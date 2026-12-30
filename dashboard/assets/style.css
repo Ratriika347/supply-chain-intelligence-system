@@ -1,0 +1,41 @@
+.sidebar-nav .nav-item {
+    color: #CBD5E1 !important;
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+/* hover effect */
+.sidebar-nav .nav-item:hover {
+    background-color: rgba(30, 41, 59, 0.7) !important;
+    color: white !important;
+    transform: translateX(3px);
+}
+
+/* active state */
+.sidebar-nav .nav-item.active {
+    color: white !important;
+    background: rgba(30, 41, 59, 0.9) !important;
+}
+
+/* ACTIVE INDICATOR BAR (PRO LOOK) */
+.sidebar-nav .nav-item.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 20%;
+    height: 60%;
+    width: 3px;
+    background: #3B82F6;
+    border-radius: 4px;
+}
+
+/* icon spacing */
+.sidebar-nav i {
+    font-size: 16px;
+    opacity: 0.9;
+}
